@@ -1,4 +1,15 @@
-﻿const firebaseConfig = {
+﻿// Load Google Tag Manager for pages that include the shared Firebase config.
+(function (window, document) {
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+
+  const script = document.createElement('script');
+  script.async = true;
+  script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-KGVXCZTW';
+  document.head.appendChild(script);
+})(window, document);
+
+const firebaseConfig = {
   apiKey: "AIzaSyB-AOH-ceKkUM-Ndr67_iW04eQ95BMMGi8",
   authDomain: "flowershop-d26f4.firebaseapp.com",
   projectId: "flowershop-d26f4",
